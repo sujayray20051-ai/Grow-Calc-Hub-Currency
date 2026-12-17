@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>GrowCalcHub.com | সেরা অনলাইন SIP, EMI, Compound Interest ও CAGR ক্যালকুলেটর</title>
+    <meta name="description" content="GrowCalcHub.com হলো একটি নির্ভুল, দ্রুত এবং সম্পূর্ণ ফ্রি অল-ইন-ওয়ান ফিন্যান্সিয়াল ও ইনভেস্টমেন্ট ক্যালকুলেটর হাব। সহজেই SIP, চক্রবৃদ্ধি সুদ (Compound Interest), লোন EMI, এবং ব্যবসার CAGR ও ROI হিসাব করুন।">
+    <meta name="keywords" content="SIP calculator, EMI calculator, Compound Interest calculator, CAGR calculator, ROI calculator, ফিন্যান্সিয়াল ক্যালকুলেটর, বিনিয়োগ ক্যালকুলেটর, মিউচুয়াল ফান্ড হিসাব, GrowCalcHub">
+    <meta name="author" content="GrowCalcHub.com">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://growcalchub.com">
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://growcalchub.com">
+    <meta property="og:title" content="GrowCalcHub.com - নির্ভুল ফিন্যান্সিয়াল ও ইনভেস্টমেন্ট গ্রোথ ক্যালকুলেটর">
+    <meta property="og:description" content="আপনার বিনিয়োগ, লোন EMI এবং ব্যবসার প্রবৃদ্ধি নিখুঁতভাবে হিসাব করুন GrowCalcHub.com এর ফ্রি অনলাইন টুলস দিয়ে।">
+    <meta property="og:site_name" content="GrowCalcHub">
+
+    <!-- Google Fonts: Hind Siliguri (Bengali) & Inter (Numbers/English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Inter"', 'sans-serif'],
+                        num: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            emerald: '#059669',
+                            emeraldDark: '#047857',
+                            mint: '#ecfdf5',
+                            navy: '#0f172a',
+                            slate: '#475569',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom Styling for Sliders & UI Polish -->
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+            overflow-x: hidden;
+        }
+        /* Custom Range Slider Styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 6px;
+            background: #e2e8f0;
+            border-radius: 9999px;
+            outline: none;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #059669;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(5, 150, 105, 0.4);
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        input[type=range]::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #059669;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(5, 150, 105, 0.4);
+            cursor: pointer;
+        }
+        .ad-slot {
+            background-image: repeating-linear-gradient(45deg, #f8fafc, #f8fafc 10px, #f1f5f9 10px, #f1f5f9 20px);
+        }
+        /* Hide number input spinners */
+        input[type=number]::-webkit-inner-spin-button, 
+        input[type=number]::-webkit-outer-spin-button { 
+            -webkit-appearance: none; 
+            margin: 0; 
+        }
+        input[type=number] {
+            -moz-appearance: textfield;
+        }
+    </style>
+
+    <!-- JSON-LD Structured Data (WebApplication & FAQPage) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "GrowCalcHub.com",
+          "url": "https://growcalchub.com",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "All",
+          "description": "An all-in-one accurate online financial calculator hub for SIP, Compound Interest, Loan EMI, CAGR, and ROI calculations in Bengali.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "SIP (Systematic Investment Plan) কী এবং এটি কীভাবে কাজ করে?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SIP হলো মিউচুয়াল ফান্ডে নিয়মিতভাবে (সাধারণত প্রতি মাসে) একটি নির্দিষ্ট পরিমাণ অর্থ বিনিয়োগ করার পদ্ধতি। এটি চক্রবৃদ্ধি সুদের (Compounding) মাধ্যমে দীর্ঘমেয়াদে বড় তহবিল গঠনে সাহায্য করে।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "চক্রবৃদ্ধি সুদ (Compound Interest) ও সরল সুদের মধ্যে পার্থক্য কী?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "সরল সুদে কেবল আসলের ওপর সুদ গণনা করা হয়, কিন্তু চক্রবৃদ্ধি সুদে আসল ও পূর্ববর্তী অর্জিত সুদ উভয়ের ওপরই পুনরায় সুদ গণনা করা হয়, ফলে বিনিয়োগ দ্রুত বৃদ্ধি পায়।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "EMI কীভাবে হিসাব করা হয়?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "EMI বা Equated Monthly Installment হলো ঋণের আসল এবং সুদের সমন্বয়ে প্রতি মাসে প্রদেয় নির্দিষ্ট কিস্তি। এটি P × r × (1 + r)^n / ((1 + r)^n - 1) সূত্রের মাধ্যমে নিখুঁতভাবে হিসাব করা হয়।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "CAGR এবং ROI-এর মধ্যে পার্থক্য কী?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ROI (Return on Investment) মোট লাভের শতাংশ দেখায়, অন্যদিকে CAGR (Compound Annual Growth Rate) সময়ের সাথে সাথে বার্ষিক গড় চক্রবৃদ্ধি হারে বিনিয়োগ কতটুকু বেড়েছে তা নির্দেশ করে।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "GrowCalcHub.com-এ আমার তথ্য কি নিরাপদ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "হ্যাঁ, ১০০% নিরাপদ। আমাদের সকল ক্যালকুলেশন সরাসরি আপনার ব্রাউজারে (Client-side) সম্পন্ন হয়। আমরা আপনার কোনো আর্থিক বা ব্যক্তিগত তথ্য সার্ভারে সংরক্ষণ করি না।"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Custom Brand Logo (SVG + Wordmark) -->
+                <a href="#" class="flex items-center gap-2.5 group focus:outline-none">
+                    <div class="w-10 h-10 flex items-center justify-center rounded-xl bg-brand-navy shadow-md group-hover:bg-brand-emerald transition-colors duration-300">
+                        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GrowCalcHub Logo">
+                            <path d="M16 3L27 9V20C27 25.5 22.2 28.8 16 30.5C9.8 28.8 5 25.5 5 20V9L16 3Z" fill="#059669" fill-opacity="0.2" stroke="#10b981" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M10 21L14.5 16.5L18 20L23 13" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M19 13H23V17" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-num font-extrabold text-xl tracking-tight text-brand-navy">
+                            Grow<span class="text-brand-emerald">Calc</span>Hub
+                        </span>
+                        <span class="text-[10px] font-medium text-brand-slate tracking-wider uppercase">.com • আর্থিক টুলস</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-6 text-sm font-semibold text-brand-slate">
+                    <a href="#calculators" class="hover:text-brand-emerald transition-colors">ক্যালকুলেটরসমূহ</a>
+                    <a href="#guide" class="hover:text-brand-emerald transition-colors">গাইড ও টিপস</a>
+                    <a href="#faq" class="hover:text-brand-emerald transition-colors">সাধারণ প্রশ্নোত্তর</a>
+                    <button onclick="openModal('about')" class="hover:text-brand-emerald transition-colors">আমাদের সম্পর্কে</button>
+                    <button onclick="openModal('contact')" class="px-4 py-2 rounded-lg bg-brand-emerald text-white hover:bg-brand-emeraldDark transition-colors shadow-sm">যোগাযোগ</button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-brand-navy hover:bg-slate-100 focus:outline-none" aria-label="মেনু খুলুন">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#calculators" class="block px-3 py-2 rounded-lg text-base font-medium text-brand-navy hover:bg-brand-mint hover:text-brand-emerald">ক্যালকুলেটরসমূহ</a>
+            <a href="#guide" class="block px-3 py-2 rounded-lg text-base font-medium text-brand-navy hover:bg-brand-mint hover:text-brand-emerald">গাইড ও টিপস</a>
+            <a href="#faq" class="block px-3 py-2 rounded-lg text-base font-medium text-brand-navy hover:bg-brand-mint hover:text-brand-emerald">সাধারণ প্রশ্নোত্তর</a>
+            <button onclick="openModal('about'); toggleMobileMenu();" class="w-full text-left block px-3 py-2 rounded-lg text-base font-medium text-brand-navy hover:bg-brand-mint hover:text-brand-emerald">আমাদের সম্পর্কে</button>
+            <button onclick="openModal('contact'); toggleMobileMenu();" class="w-full text-left block px-3 py-2 rounded-lg text-base font-medium bg-brand-emerald text-white">যোগাযোগ করুন</button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        
+        <!-- Hero Section -->
+        <section class="relative bg-brand-navy text-white overflow-hidden">
+            <div class="absolute inset-0 opacity-10">
+                <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="1"/>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#grid-pattern)" />
+                </svg>
+            </div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 text-center">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-emerald/20 border border-emerald-500/30 text-emerald-300 text-xs sm:text-sm font-medium mb-4">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    ১০০% নির্ভুল ও সম্পূর্ণ ফ্রি ফিন্যান্সিয়াল টুলস
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight max-w-4xl mx-auto">
+                    আপনার বিনিয়োগ ও ব্যবসার প্রবৃদ্ধি হিসাব করুন <span class="text-emerald-400">নিখুঁতভাবে</span>
+                </h1>
+                <p class="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                    GrowCalcHub.com-এর মাধ্যমে মুহূর্তেই SIP, চক্রবৃদ্ধি সুদ (Compound Interest), লোন EMI এবং ব্যবসার CAGR ও ROI হিসাব করুন রিয়েল-টাইম গ্রাফ ও ভিজ্যুয়াল রিপোর্টসহ।
+                </p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                    <a href="#calculators" class="px-6 py-3 rounded-xl bg-brand-emerald hover:bg-emerald-600 text-white font-semibold shadow-lg shadow-emerald-900/30 transition-all">
+                        হিসাব শুরু করুন
+                    </a>
+                    <a href="#guide" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20 transition-all">
+                        বিনিয়োগ গাইড পড়ুন
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- AdSense Slot 1: Top Leaderboard Banner (Non-intrusive) -->
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
+            <div class="ad-slot w-full min-h-[90px] border border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center p-3 text-center">
+                <span class="text-[10px] uppercase tracking-widest text-slate-400 font-semibold">বিজ্ঞাপন স্থান (AdSense Responsive Banner Slot)</span>
+                <span class="text-xs text-slate-400 mt-1">৭২৮×৯০ (ডেস্কটপ) / ৩২০×১০০ (মোবাইল) রেসপন্সিভ ডিসপ্লে অ্যাড এরিয়া</span>
+            </div>
+        </div>
+
+        <!-- Calculator Hub Section -->
+        <section id="calculators" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            
+            <!-- Currency Selector & Header -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy">স্মার্ট ক্যালকুলেটর হাব</h2>
+                    <p class="text-sm text-brand-slate mt-1">আপনার প্রয়োজনীয় ক্যালকুলেটরটি নির্বাচন করুন এবং স্লাইডার সরিয়ে ফলাফল দেখুন</p>
+                </div>
+                <!-- Currency Toggle (INR / BDT / USD) -->
+                <div class="inline-flex items-center bg-white border border-slate-200 rounded-xl p-1 shadow-sm self-start sm:self-auto">
+                    <span class="text-xs font-medium text-brand-slate px-2.5">মুদ্রা:</span>
+                    <button onclick="setCurrency('₹')" id="curr-INR" class="curr-btn px-3 py-1.5 rounded-lg text-sm font-bold bg-brand-emerald text-white transition-all">₹ INR</button>
+                    <button onclick="setCurrency('৳')" id="curr-BDT" class="curr-btn px-3 py-1.5 rounded-lg text-sm font-bold text-brand-slate hover:text-brand-navy transition-all">৳ BDT</button>
+                    <button onclick="setCurrency('$')" id="curr-USD" class="curr-btn px-3 py-1.5 rounded-lg text-sm font-bold text-brand-slate hover:text-brand-navy transition-all">$ USD</button>
+                </div>
+            </div>
+
+            <!-- Tabs Navigation -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+                <button onclick="switchTab('sip')" id="tab-sip" class="calc-tab flex items-center justify-center gap-2 p-3.5 rounded-xl font-bold text-sm sm:text-base transition-all bg-brand-navy text-white shadow-md border border-brand-navy">
+                    <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                    SIP ক্যালকুলেটর
+                </button>
+                <button onclick="switchTab('ci')" id="tab-ci" class="calc-tab flex items-center justify-center gap-2 p-3.5 rounded-xl font-bold text-sm sm:text-base transition-all bg-white text-brand-slate hover:bg-brand-mint hover:text-brand-emerald border border-slate-200 shadow-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                    চক্রবৃদ্ধি সুদ (CI)
+                </button>
+                <button onclick="switchTab('emi')" id="tab-emi" class="calc-tab flex items-center justify-center gap-2 p-3.5 rounded-xl font-bold text-sm sm:text-base transition-all bg-white text-brand-slate hover:bg-brand-mint hover:text-brand-emerald border border-slate-200 shadow-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                    লোন EMI
+                </button>
+                <button onclick="switchTab('cagr')" id="tab-cagr" class="calc-tab flex items-center justify-center gap-2 p-3.5 rounded-xl font-bold text-sm sm:text-base transition-all bg-white text-brand-slate hover:bg-brand-mint hover:text-brand-emerald border border-slate-200 shadow-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"/></svg>
+                    CAGR ও ROI
+                </button>
+            </div>
+
+            <!-- Main Calculator Card -->
+            <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-5 sm:p-8">
+                
+                <!-- 1. SIP Calculator Panel -->
+                <div id="panel-sip" class="calc-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="border-b border-slate-100 pb-3">
+                            <h3 class="text-xl font-bold text-brand-navy">SIP ক্যালকুলেটর (মিউচুয়াল ফান্ড ও মাসিক সঞ্চয়)</h3>
+                            <p class="text-xs text-brand-slate mt-1">সূত্র: FV = P × [((1 + r)ⁿ - 1) / r] × (1 + r)</p>
+                        </div>
+
+                        <!-- Monthly Investment -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="sipAmountInput" class="font-semibold text-sm sm:text-base text-brand-navy">মাসিক বিনিয়োগের পরিমাণ</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <span class="curr-symbol font-num font-bold text-brand-emerald mr-1">₹</span>
+                                    <input type="number" id="sipAmountInput" value="5000" min="500" max="500000" step="500" class="w-24 sm:w-28 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                </div>
+                            </div>
+                            <input type="range" id="sipAmountRange" value="5000" min="500" max="100000" step="500">
+                        </div>
+
+                        <!-- Expected Return Rate -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="sipRateInput" class="font-semibold text-sm sm:text-base text-brand-navy">প্রত্যাশিত বার্ষিক রিটার্ন (%)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <input type="number" id="sipRateInput" value="12" min="1" max="30" step="0.5" class="w-16 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                    <span class="font-num font-bold text-brand-emerald ml-1">%</span>
+                                </div>
+                            </div>
+                            <input type="range" id="sipRateRange" value="12" min="1" max="30" step="0.5">
+                        </div>
+
+                        <!-- Time Period -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="sipYearsInput" class="font-semibold text-sm sm:text-base text-brand-navy">বিনিয়োগের সময়কাল (বছর)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <input type="number" id="sipYearsInput" value="10" min="1" max="40" step="1" class="w-16 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                    <span class="text-sm font-bold text-brand-emerald ml-1">বছর</span>
+                                </div>
+                            </div>
+                            <input type="range" id="sipYearsRange" value="10" min="1" max="40" step="1">
+                        </div>
+
+                        <!-- Result Summary Cards -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4">
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">মোট বিনিয়োগকৃত অর্থ</span>
+                                <div class="font-num font-bold text-lg text-brand-navy mt-1" id="sipInvestedOut">₹6,00,000</div>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">সম্ভাব্য মুনাফা (Returns)</span>
+                                <div class="font-num font-bold text-lg text-brand-emerald mt-1" id="sipReturnsOut">₹5,61,695</div>
+                            </div>
+                            <div class="bg-brand-emerald text-white rounded-xl p-4 shadow-md">
+                                <span class="text-xs text-emerald-100 font-medium">মোট ম্যাচিউরিটি মূল্য</span>
+                                <div class="font-num font-extrabold text-xl mt-1" id="sipTotalOut">₹11,61,695</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doughnut Chart -->
+                    <div class="lg:col-span-5 flex flex-col items-center justify-center bg-slate-50 rounded-2xl p-6 border border-slate-100">
+                        <div class="w-full max-w-[260px] h-[260px] relative">
+                            <canvas id="sipChart"></canvas>
+                        </div>
+                        <div class="flex justify-center gap-6 mt-5 text-xs sm:text-sm font-medium">
+                            <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-brand-navy"></span>বিনিয়োগকৃত অর্থ</span>
+                            <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-brand-emerald"></span>সম্ভাব্য লাভ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Compound Interest Calculator Panel -->
+                <div id="panel-ci" class="calc-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="border-b border-slate-100 pb-3">
+                            <h3 class="text-xl font-bold text-brand-navy">চক্রবৃদ্ধি সুদ ক্যালকুলেটর (Compound Interest)</h3>
+                            <p class="text-xs text-brand-slate mt-1">সূত্র: A = P × (1 + r/k)^(k×t)</p>
+                        </div>
+
+                        <!-- Principal -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="ciPrincipalInput" class="font-semibold text-sm sm:text-base text-brand-navy">প্রাথমিক মূলধন (Principal)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <span class="curr-symbol font-num font-bold text-brand-emerald mr-1">₹</span>
+                                    <input type="number" id="ciPrincipalInput" value="100000" min="1000" max="10000000" step="1000" class="w-28 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                </div>
+                            </div>
+                            <input type="range" id="ciPrincipalRange" value="100000" min="1000" max="2000000" step="5000">
+                        </div>
+
+                        <!-- Rate -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="ciRateInput" class="font-semibold text-sm sm:text-base text-brand-navy">বার্ষিক সুদের হার (%)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <input type="number" id="ciRateInput" value="10" min="1" max="30" step="0.5" class="w-16 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                    <span class="font-num font-bold text-brand-emerald ml-1">%</span>
+                                </div>
+                            </div>
+                            <input type="range" id="ciRateRange" value="10" min="1" max="30" step="0.5">
+                        </div>
+
+                        <!-- Years & Frequency -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="space-y-2">
+                                <div class="flex justify-between items-center">
+                                    <label for="ciYearsInput" class="font-semibold text-sm text-brand-navy">সময়কাল (বছর)</label>
+                                    <span class="font-num font-bold text-brand-emerald" id="ciYearsBadge">10 বছর</span>
+                                </div>
+                                <input type="range" id="ciYearsRange" value="10" min="1" max="30" step="1">
+                                <input type="hidden" id="ciYearsInput" value="10">
+                            </div>
+                            <div class="space-y-1.5">
+                                <label for="ciFreqSelect" class="font-semibold text-sm text-brand-navy block">চক্রবৃদ্ধির ধরন (Compounding)</label>
+                                <select id="ciFreqSelect" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-brand-navy focus:border-brand-emerald focus:outline-none">
+                                    <option value="1">বার্ষিক (Yearly)</option>
+                                    <option value="2">অর্ধ-বার্ষিক (Half-Yearly)</option>
+                                    <option value="4" selected>ত্রৈমাসিক (Quarterly)</option>
+                                    <option value="12">মাসিক (Monthly)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Outputs -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3">
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">প্রাথমিক মূলধন</span>
+                                <div class="font-num font-bold text-lg text-brand-navy mt-1" id="ciPrincipalOut">₹1,00,000</div>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">মোট অর্জিত সুদ</span>
+                                <div class="font-num font-bold text-lg text-brand-emerald mt-1" id="ciInterestOut">₹1,68,506</div>
+                            </div>
+                            <div class="bg-brand-emerald text-white rounded-xl p-4 shadow-md">
+                                <span class="text-xs text-emerald-100 font-medium">সর্বমোট পরিমাণ</span>
+                                <div class="font-num font-extrabold text-xl mt-1" id="ciTotalOut">₹2,68,506</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Year-by-Year Bar Chart -->
+                    <div class="lg:col-span-5 flex flex-col items-center justify-center bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                        <h4 class="text-sm font-bold text-brand-navy mb-3">বছরওয়ারী প্রবৃদ্ধি গ্রাফ</h4>
+                        <div class="w-full h-[260px] relative">
+                            <canvas id="ciChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Loan EMI Calculator Panel -->
+                <div id="panel-emi" class="calc-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="border-b border-slate-100 pb-3">
+                            <h3 class="text-xl font-bold text-brand-navy">লোন EMI ক্যালকুলেটর (হোম, কার ও পার্সোনাল লোন)</h3>
+                            <p class="text-xs text-brand-slate mt-1">সূত্র: EMI = P × r × (1 + r)ⁿ / ((1 + r)ⁿ - 1)</p>
+                        </div>
+
+                        <!-- Loan Amount -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="emiAmountInput" class="font-semibold text-sm sm:text-base text-brand-navy">মোট লোনের পরিমাণ</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <span class="curr-symbol font-num font-bold text-brand-emerald mr-1">₹</span>
+                                    <input type="number" id="emiAmountInput" value="1000000" min="10000" max="50000000" step="10000" class="w-28 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                </div>
+                            </div>
+                            <input type="range" id="emiAmountRange" value="1000000" min="50000" max="10000000" step="50000">
+                        </div>
+
+                        <!-- Interest Rate -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="emiRateInput" class="font-semibold text-sm sm:text-base text-brand-navy">বার্ষিক সুদের হার (%)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <input type="number" id="emiRateInput" value="9.5" min="1" max="25" step="0.1" class="w-16 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                    <span class="font-num font-bold text-brand-emerald ml-1">%</span>
+                                </div>
+                            </div>
+                            <input type="range" id="emiRateRange" value="9.5" min="1" max="25" step="0.1">
+                        </div>
+
+                        <!-- Tenure -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="emiYearsInput" class="font-semibold text-sm sm:text-base text-brand-navy">লোন পরিশোধের মেয়াদ (বছর)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <input type="number" id="emiYearsInput" value="10" min="1" max="30" step="1" class="w-16 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                    <span class="text-sm font-bold text-brand-emerald ml-1">বছর</span>
+                                </div>
+                            </div>
+                            <input type="range" id="emiYearsRange" value="10" min="1" max="30" step="1">
+                        </div>
+
+                        <!-- Outputs -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4">
+                            <div class="bg-brand-emerald text-white rounded-xl p-4 shadow-md">
+                                <span class="text-xs text-emerald-100 font-medium">মাসিক কিস্তি (Monthly EMI)</span>
+                                <div class="font-num font-extrabold text-xl mt-1" id="emiMonthlyOut">₹12,940</div>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">মোট প্রদেয় সুদ</span>
+                                <div class="font-num font-bold text-lg text-rose-600 mt-1" id="emiInterestOut">₹5,52,771</div>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">সর্বমোট পরিশোধ (আসল+সুদ)</span>
+                                <div class="font-num font-bold text-lg text-brand-navy mt-1" id="emiTotalOut">₹15,52,771</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doughnut Chart -->
+                    <div class="lg:col-span-5 flex flex-col items-center justify-center bg-slate-50 rounded-2xl p-6 border border-slate-100">
+                        <div class="w-full max-w-[260px] h-[260px] relative">
+                            <canvas id="emiChart"></canvas>
+                        </div>
+                        <div class="flex justify-center gap-6 mt-5 text-xs sm:text-sm font-medium">
+                            <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-brand-navy"></span>আসল লোন</span>
+                            <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-rose-500"></span>মোট সুদ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. CAGR & ROI Calculator Panel -->
+                <div id="panel-cagr" class="calc-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="border-b border-slate-100 pb-3">
+                            <h3 class="text-xl font-bold text-brand-navy">CAGR ও ROI ক্যালকুলেটর (ব্যবসা ও বিনিয়োগ প্রবৃদ্ধি)</h3>
+                            <p class="text-xs text-brand-slate mt-1">সূত্র: CAGR = ((Final / Initial)^(1 / Years) - 1) × 100</p>
+                        </div>
+
+                        <!-- Initial Value -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="cagrInitialInput" class="font-semibold text-sm sm:text-base text-brand-navy">প্রাথমিক বিনিয়োগ (Initial Value)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <span class="curr-symbol font-num font-bold text-brand-emerald mr-1">₹</span>
+                                    <input type="number" id="cagrInitialInput" value="100000" min="1" step="1000" class="w-28 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Final Value -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="cagrFinalInput" class="font-semibold text-sm sm:text-base text-brand-navy">বর্তমান বা চূড়ান্ত মূল্য (Final Value)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <span class="curr-symbol font-num font-bold text-brand-emerald mr-1">₹</span>
+                                    <input type="number" id="cagrFinalInput" value="250000" min="1" step="1000" class="w-28 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Duration -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label for="cagrYearsInput" class="font-semibold text-sm sm:text-base text-brand-navy">মোট সময়কাল (বছর)</label>
+                                <div class="flex items-center bg-brand-mint border border-emerald-200 rounded-lg px-3 py-1.5">
+                                    <input type="number" id="cagrYearsInput" value="5" min="1" max="50" step="0.5" class="w-16 bg-transparent font-num font-bold text-brand-emerald text-right focus:outline-none">
+                                    <span class="text-sm font-bold text-brand-emerald ml-1">বছর</span>
+                                </div>
+                            </div>
+                            <input type="range" id="cagrYearsRange" value="5" min="1" max="30" step="0.5">
+                        </div>
+
+                        <!-- Outputs -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4">
+                            <div class="bg-brand-emerald text-white rounded-xl p-4 shadow-md">
+                                <span class="text-xs text-emerald-100 font-medium">বার্ষিক প্রবৃদ্ধি (CAGR)</span>
+                                <div class="font-num font-extrabold text-2xl mt-1" id="cagrOut">20.11%</div>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">মোট রিটার্ন (Total ROI)</span>
+                                <div class="font-num font-bold text-xl text-brand-navy mt-1" id="roiOut">150.00%</div>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                <span class="text-xs text-brand-slate font-medium">মোট লাভ / ক্ষতি</span>
+                                <div class="font-num font-bold text-lg text-brand-emerald mt-1" id="profitOut">+₹1,50,000</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Info Card -->
+                    <div class="lg:col-span-5 bg-gradient-to-br from-brand-navy to-slate-800 text-white rounded-2xl p-6 space-y-4 shadow-lg">
+                        <div class="w-12 h-12 rounded-xl bg-brand-emerald/20 flex items-center justify-center text-emerald-400">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <h4 class="text-lg font-bold">ব্যবসা ও বিনিয়োগে CAGR কেন গুরুত্বপূর্ণ?</h4>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            শেয়ার বাজার, মিউচুয়াল ফান্ড বা যেকোনো ব্যবসার আয় প্রতি বছর সমান হয় না। CAGR (Compound Annual Growth Rate) আপনাকে একটি স্থিতিশীল বার্ষিক গড় প্রবৃদ্ধির হার দেখায়, যার মাধ্যমে সহজেই দুটি ভিন্ন বিনিয়োগের তুলনা করা সম্ভব।
+                        </p>
+                        <div class="pt-2 border-t border-white/10 text-xs text-emerald-300 font-medium">
+                            টিপস: ১০%-১৫% বা তার বেশি CAGR দীর্ঘমেয়াদে মুদ্রাস্ফীতিকে হারাতে সাহায্য করে।
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEO-Rich Educational Content & Sidebar Ad Layout -->
+        <section id="guide" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Main Educational Articles (8 Columns) -->
+                <article class="lg:col-span-8 space-y-8">
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                        <h2 class="text-2xl font-bold text-brand-navy mb-4 flex items-center gap-2">
+                            <span class="w-1.5 h-6 bg-brand-emerald rounded-full"></span>
+                            কিভাবে SIP এবং চক্রবৃদ্ধি সুদ (Compound Interest) কাজ করে?
+                        </h2>
+                        <div class="space-y-4 text-slate-600 leading-relaxed text-[15px]">
+                            <p>
+                                আর্থিক স্বাধীনতা অর্জনের সবচেয়ে কার্যকর এবং পরীক্ষিত উপায় হলো নিয়মিত বিনিয়োগ ও ধৈর্য। <strong>SIP (Systematic Investment Plan)</strong> আপনাকে প্রতি মাসে একটি নির্দিষ্ট পরিমাণ অর্থ মিউচুয়াল ফান্ডে বিনিয়োগ করার সুযোগ দেয়। এর সবচেয়ে বড় শক্তি হলো <strong>চক্রবৃদ্ধি সুদ (Power of Compounding)</strong> এবং <em>Rupee Cost Averaging</em>।
+                            </p>
+                            <p>
+                                যখন আপনি দীর্ঘমেয়াদে (যেমন ১০, ১৫ বা ২০ বছর) বিনিয়োগ করেন, তখন কেবল আপনার মূলধনের ওপরই নয়, বরং পূর্ববর্তী বছরগুলোতে অর্জিত মুনাফার ওপরও নতুন করে মুনাফা যুক্ত হতে থাকে। একে বিজ্ঞানী আলবার্ট আইনস্টাইন "পৃথিবীর অষ্টম আশ্চর্য" বলে অভিহিত করেছিলেন।
+                            </p>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-brand-navy mt-8 mb-3">সঠিক আর্থিক পরিকল্পনার ৫টি কার্যকর কৌশল</h3>
+                        <ul class="space-y-3 text-slate-600 text-[15px]">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-brand-mint text-brand-emerald font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">১</span>
+                                <span><strong>জরুরি তহবিল (Emergency Fund) তৈরি:</strong> বিনিয়োগ শুরু করার আগে অন্তত ৬ মাসের পারিবারিক খরচের সমপরিমাণ অর্থ নিরাপদ সঞ্চয়ে রাখুন।</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-brand-mint text-brand-emerald font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">২</span>
+                                <span><strong>দ্রুত শুরু করুন:</strong> কম টাকা দিয়েও যত দ্রুত সম্ভব বিনিয়োগ শুরু করুন। সময় যত বেশি হবে, চক্রবৃদ্ধির প্রভাব তত শক্তিশালী হবে।</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-brand-mint text-brand-emerald font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">৩</span>
+                                <span><strong>৫০-৩০-২০ বাজেট নিয়ম মানুন:</strong> আপনার আয়ের ৫০% প্রয়োজনে, ৩০% শখে এবং অন্তত ২০% সঞ্চয় ও বিনিয়োগে ব্যয় করুন।</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-brand-mint text-brand-emerald font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">৪</span>
+                                <span><strong>বৈচিত্র্যময় বিনিয়োগ (Diversification):</strong> সব টাকা এক জায়গায় না রেখে ইক্যুইটি, ডেট ফান্ড এবং স্থায়ী আমানতের মধ্যে ভাগ করে বিনিয়োগ করুন।</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-brand-mint text-brand-emerald font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">৫</span>
+                                <span><strong>লোন নেওয়ার আগে EMI যাচাই করুন:</strong> আপনার মাসিক আয়ের ৩০%-৪০%-এর বেশি যেন কোনো ঋণের কিস্তি (EMI) না হয়, তা নিশ্চিত করতে GrowCalcHub-এর EMI ক্যালকুলেটর ব্যবহার করুন।</span>
+                            </li>
+                        </ul>
+
+                        <h3 class="text-xl font-bold text-brand-navy mt-8 mb-3">EMI ক্যালকুলেটর ব্যবহারের সুবিধা</h3>
+                        <p class="text-slate-600 leading-relaxed text-[15px]">
+                            হোম লোন, কার লোন বা পার্সোনাল লোন নেওয়ার আগে সঠিক আর্থিক পরিকল্পনা থাকা জরুরি। আমাদের <strong>লোন EMI ক্যালকুলেটর</strong> আপনাকে আগে থেকেই জানিয়ে দেয় প্রতি মাসে ঠিক কত টাকা কিস্তি দিতে হবে এবং পুরো মেয়াদে ব্যাংক বা আর্থিক প্রতিষ্ঠানকে কত টাকা অতিরিক্ত সুদ দিতে হবে। এতে আপনি আপনার বাজেটের সাথে সামঞ্জস্যপূর্ণ মেয়াদ ও ঋণের পরিমাণ নির্ধারণ করতে পারবেন।
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Sidebar with AdSense Slot 2 & Quick Links (4 Columns) -->
+                <aside class="lg:col-span-4 space-y-6">
+                    <!-- AdSense Slot 2: In-Content/Sidebar Rectangle -->
+                    <div class="ad-slot w-full min-h-[280px] border border-dashed border-slate-300 rounded-2xl flex flex-col items-center justify-center p-6 text-center sticky top-24">
+                        <span class="text-[10px] uppercase tracking-widest text-slate-400 font-semibold">বিজ্ঞাপন স্থান (AdSense Sidebar Ad)</span>
+                        <span class="text-xs text-slate-400 mt-2">৩০০×২৫০ বা ৩০০×৬০০ (Half Page) রেসপন্সিভ ডিসপ্লে অ্যাড</span>
+                    </div>
+
+                    <!-- Quick Financial Tip Card -->
+                    <div class="bg-brand-mint border border-emerald-200 rounded-2xl p-6">
+                        <h4 class="font-bold text-brand-navy mb-2">স্মার্ট রুল অফ ৭২ (Rule of 72)</h4>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            আপনার বিনিয়োগ কত বছরে দ্বিগুণ হবে তা জানতে <strong>৭২ কে বার্ষিক সুদের হার দিয়ে ভাগ</strong> করুন। যেমন: বার্ষিক ১২% রিটার্নে আপনার টাকা <code>72 ÷ 12 = 6</code> বছরে দ্বিগুণ হবে!
+                        </p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Interactive FAQ Section -->
+        <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy">সাধারণ প্রশ্নোত্তর (FAQ)</h2>
+                <p class="text-sm text-brand-slate mt-2">GrowCalcHub.com এবং ফিন্যান্সিয়াল হিসাব সংক্রান্ত গুরুত্বপূর্ণ প্রশ্ন ও উত্তর</p>
+            </div>
+
+            <div class="space-y-3" id="faqContainer">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-semibold text-brand-navy hover:bg-slate-50 transition-colors">
+                        <span>১. SIP (Systematic Investment Plan) কী এবং এটি কীভাবে কাজ করে?</span>
+                        <svg class="w-5 h-5 text-brand-emerald transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                        SIP হলো মিউচুয়াল ফান্ডে নিয়মিতভাবে (সাধারণত প্রতি মাসে) একটি নির্দিষ্ট পরিমাণ অর্থ বিনিয়োগ করার পদ্ধতি। এটি চক্রবৃদ্ধি সুদের (Compounding) মাধ্যমে দীর্ঘমেয়াদে বড় তহবিল গঠনে সাহায্য করে।
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-semibold text-brand-navy hover:bg-slate-50 transition-colors">
+                        <span>২. চক্রবৃদ্ধি সুদ (Compound Interest) ও সরল সুদের মধ্যে পার্থক্য কী?</span>
+                        <svg class="w-5 h-5 text-brand-emerald transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                        সরল সুদে কেবল আসলের ওপর সুদ গণনা করা হয়, কিন্তু চক্রবৃদ্ধি সুদে আসল ও পূর্ববর্তী অর্জিত সুদ উভয়ের ওপরই পুনরায় সুদ গণনা করা হয়, ফলে বিনিয়োগ দ্রুত বৃদ্ধি পায়।
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-semibold text-brand-navy hover:bg-slate-50 transition-colors">
+                        <span>৩. EMI কীভাবে হিসাব করা হয়?</span>
+                        <svg class="w-5 h-5 text-brand-emerald transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                        EMI বা Equated Monthly Installment হলো ঋণের আসল এবং সুদের সমন্বয়ে প্রতি মাসে প্রদেয় নির্দিষ্ট কিস্তি। এটি P × r × (1 + r)^n / ((1 + r)^n - 1) সূত্রের মাধ্যমে নিখুঁতভাবে হিসাব করা হয়।
+                    </div>
+                </div>
+                <!-- FAQ Item 4 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-semibold text-brand-navy hover:bg-slate-50 transition-colors">
+                        <span>৪. CAGR এবং ROI-এর মধ্যে পার্থক্য কী?</span>
+                        <svg class="w-5 h-5 text-brand-emerald transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                        ROI (Return on Investment) মোট লাভের শতাংশ দেখায়, অন্যদিকে CAGR (Compound Annual Growth Rate) সময়ের সাথে সাথে বার্ষিক গড় চক্রবৃদ্ধি হারে বিনিয়োগ কতটুকু বেড়েছে তা নির্দেশ করে।
+                    </div>
+                </div>
+                <!-- FAQ Item 5 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-semibold text-brand-navy hover:bg-slate-50 transition-colors">
+                        <span>৫. GrowCalcHub.com-এ আমার তথ্য কি নিরাপদ?</span>
+                        <svg class="w-5 h-5 text-brand-emerald transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                        হ্যাঁ, ১০০% নিরাপদ। আমাদের সকল ক্যালকুলেশন সরাসরি আপনার ব্রাউজারে (Client-side) সম্পন্ন হয়। আমরা আপনার কোনো আর্থিক বা ব্যক্তিগত তথ্য আমাদের সার্ভারে সংরক্ষণ করি না।
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (AdSense Essential Links) -->
+    <footer class="bg-brand-navy text-slate-300 border-t border-slate-800 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Brand Summary -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2">
+                        <span class="font-num font-extrabold text-2xl text-white">Grow<span class="text-emerald-400">Calc</span>Hub</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        সবার জন্য সহজ, নির্ভুল এবং সম্পূর্ণ ফ্রি অনলাইন ফিন্যান্সিয়াল ক্যালকুলেটর প্ল্যাটফর্ম। আপনার সঠিক আর্থিক পরিকল্পনার বিশ্বস্ত সঙ্গী।
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-3">গুরুত্বপূর্ণ টুলস</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#calculators" onclick="switchTab('sip')" class="hover:text-emerald-400 transition-colors">SIP ক্যালকুলেটর</a></li>
+                        <li><a href="#calculators" onclick="switchTab('ci')" class="hover:text-emerald-400 transition-colors">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a></li>
+                        <li><a href="#calculators" onclick="switchTab('emi')" class="hover:text-emerald-400 transition-colors">লোন EMI ক্যালকুলেটর</a></li>
+                        <li><a href="#calculators" onclick="switchTab('cagr')" class="hover:text-emerald-400 transition-colors">CAGR ও ROI ক্যালকুলেটর</a></li>
+                    </ul>
+                </div>
+
+                <!-- AdSense Policy Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-3">নীতিমালা ও যোগাযোগ</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><button onclick="openModal('about')" class="hover:text-emerald-400 transition-colors">আমাদের সম্পর্কে (About Us)</button></li>
+                        <li><button onclick="openModal('privacy')" class="hover:text-emerald-400 transition-colors">গোপনীয়তা নীতি (Privacy Policy)</button></li>
+                        <li><button onclick="openModal('terms')" class="hover:text-emerald-400 transition-colors">শর্তাবলী (Terms of Service)</button></li>
+                        <li><button onclick="openModal('disclaimer')" class="hover:text-emerald-400 transition-colors">দাবিত্যাগ (Disclaimer)</button></li>
+                        <li><button onclick="openModal('contact')" class="hover:text-emerald-400 transition-colors">যোগাযোগ (Contact Us)</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
+                <p>&copy; ২০২৬ <strong class="text-slate-300">GrowCalcHub.com</strong> — সর্বস্বত্ব সংরক্ষিত।</p>
+                <p class="mt-2 sm:mt-0">তথ্যগত ও শিক্ষামূলক উদ্দেশ্যে নির্মিত।</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Overlay (For Policy Pages & Contact Form) -->
+    <div id="modalOverlay" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-center px-6 py-4 border-b border-slate-200 bg-slate-50">
+                <h3 id="modalTitle" class="text-lg font-bold text-brand-navy">শিরোনাম</h3>
+                <button onclick="closeModal()" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-200 hover:text-brand-navy transition-colors" aria-label="বন্ধ করুন">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <!-- Modal Body -->
+            <div id="modalBody" class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-4">
+                <!-- Dynamic Content Loaded via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification (No alert() used) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 bg-brand-navy text-white px-5 py-3 rounded-xl shadow-xl border-l-4 border-brand-emerald flex items-center gap-3 text-sm font-medium">
+        <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        <span id="toastMsg">সফল হয়েছে!</span>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // --- Global State ---
+        let currentCurrency = '₹';
+        let sipChartInstance = null;
+        let ciChartInstance = null;
+        let emiChartInstance = null;
+
+        // --- Number Formatting Utility ---
+        function formatMoney(num) {
+            if (!isFinite(num) || isNaN(num)) return currentCurrency + '0';
+            const rounded = Math.round(num);
+            return currentCurrency + rounded.toLocaleString('en-IN');
+        }
+
+        // --- Currency Switcher ---
+        function setCurrency(symbol) {
+            currentCurrency = symbol;
+            document.querySelectorAll('.curr-symbol').forEach(el => el.textContent = symbol);
+            document.querySelectorAll('.curr-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-emerald', 'text-white');
+                btn.classList.add('text-brand-slate');
+            });
+            const activeMap = { '₹': 'curr-INR', '৳': 'curr-BDT', '$': 'curr-USD' };
+            const activeBtn = document.getElementById(activeMap[symbol]);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-brand-emerald', 'text-white');
+                activeBtn.classList.remove('text-brand-slate');
+            }
+            calculateAll();
+        }
+
+        // --- Tab Switcher ---
+        function switchTab(tabId) {
+            document.querySelectorAll('.calc-panel').forEach(panel => panel.classList.add('hidden'));
+            document.getElementById(`panel-${tabId}`).classList.remove('hidden');
+
+            document.querySelectorAll('.calc-tab').forEach(tab => {
+                tab.classList.remove('bg-brand-navy', 'text-white', 'shadow-md', 'border-brand-navy');
+                tab.classList.add('bg-white', 'text-brand-slate', 'border-slate-200', 'shadow-sm');
+                const svg = tab.querySelector('svg');
+                if (svg) svg.classList.remove('text-emerald-400');
+            });
+
+            const activeTab = document.getElementById(`tab-${tabId}`);
+            activeTab.classList.add('bg-brand-navy', 'text-white', 'shadow-md', 'border-brand-navy');
+            activeTab.classList.remove('bg-white', 'text-brand-slate', 'border-slate-200', 'shadow-sm');
+            const activeSvg = activeTab.querySelector('svg');
+            if (activeSvg) activeSvg.classList.add('text-emerald-400');
+
+            // Re-render charts on tab switch so canvas sizes cleanly
+            if (tabId === 'sip' && sipChartInstance) sipChartInstance.resize();
+            if (tabId === 'ci' && ciChartInstance) ciChartInstance.resize();
+            if (tabId === 'emi' && emiChartInstance) emiChartInstance.resize();
+        }
+
+        // --- Sync Input & Range Helpers ---
+        function bindSync(inputId, rangeId, callback) {
+            const input = document.getElementById(inputId);
+            const range = document.getElementById(rangeId);
+            if (input && range) {
+                input.addEventListener('input', () => {
+                    range.value = input.value;
+                    callback();
+                });
+                range.addEventListener('input', () => {
+                    input.value = range.value;
+                    callback();
+                });
+            }
+        }
+
+        // --- 1. SIP Calculator Logic ---
+        function calculateSIP() {
+            const P = parseFloat(document.getElementById('sipAmountInput').value) || 0;
+            const annualRate = parseFloat(document.getElementById('sipRateInput').value) || 0;
+            const years = parseFloat(document.getElementById('sipYearsInput').value) || 0;
+
+            const r = annualRate / 12 / 100;
+            const n = years * 12;
+
+            let fv = 0;
+            if (r === 0) {
+                fv = P * n;
+            } else {
+                fv = P * ((Math.pow(1 + r, n) - 1) / r) * (1 + r);
+            }
+            const invested = P * n;
+            const returns = Math.max(0, fv - invested);
+
+            document.getElementById('sipInvestedOut').textContent = formatMoney(invested);
+            document.getElementById('sipReturnsOut').textContent = formatMoney(returns);
+            document.getElementById('sipTotalOut').textContent = formatMoney(fv);
+
+            updateSipChart(invested, returns);
+        }
+
+        function updateSipChart(invested, returns) {
+            const ctx = document.getElementById('sipChart').getContext('2d');
+            if (sipChartInstance) {
+                sipChartInstance.data.datasets[0].data = [invested, returns];
+                sipChartInstance.update();
+            } else {
+                sipChartInstance = new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['বিনিয়োগকৃত অর্থ', 'সম্ভাব্য লাভ'],
+                        datasets: [{
+                            data: [invested, returns],
+                            backgroundColor: ['#0f172a', '#059669'],
+                            borderWidth: 0,
+                            hoverOffset: 6
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        cutout: '70%',
+                        plugins: { legend: { display: false } }
+                    }
+                });
+            }
+        }
+
+        // --- 2. Compound Interest Calculator Logic ---
+        function calculateCI() {
+            const P = parseFloat(document.getElementById('ciPrincipalInput').value) || 0;
+            const annualRate = parseFloat(document.getElementById('ciRateInput').value) || 0;
+            const t = parseFloat(document.getElementById('ciYearsRange').value) || 1;
+            const k = parseInt(document.getElementById('ciFreqSelect').value) || 1;
+
+            document.getElementById('ciYearsBadge').textContent = `${t} বছর`;
+            const r = annualRate / 100;
+
+            const finalAmount = P * Math.pow(1 + (r / k), k * t);
+            const interest = finalAmount - P;
+
+            document.getElementById('ciPrincipalOut').textContent = formatMoney(P);
+            document.getElementById('ciInterestOut').textContent = formatMoney(interest);
+            document.getElementById('ciTotalOut').textContent = formatMoney(finalAmount);
+
+            // Generate Year-by-Year data
+            const labels = [];
+            const dataPoints = [];
+            for (let y = 1; y <= t; y++) {
+                labels.push(`বছর ${y}`);
+                dataPoints.push(Math.round(P * Math.pow(1 + (r / k), k * y)));
+            }
+            updateCiChart(labels, dataPoints);
+        }
+
+        function updateCiChart(labels, dataPoints) {
+            const ctx = document.getElementById('ciChart').getContext('2d');
+            if (ciChartInstance) {
+                ciChartInstance.data.labels = labels;
+                ciChartInstance.data.datasets[0].data = dataPoints;
+                ciChartInstance.update();
+            } else {
+                ciChartInstance = new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: labels,
+                        datasets: [{
+                            label: 'মোট মূল্য',
+                            data: dataPoints,
+                            backgroundColor: '#059669',
+                            borderRadius: 4
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false } },
+                        scales: {
+                            y: { beginAtZero: true, grid: { color: '#e2e8f0' } },
+                            x: { grid: { display: false } }
+                        }
+                    }
+                });
+            }
+        }
+
+        // --- 3. Loan EMI Calculator Logic ---
+        function calculateEMI() {
+            const P = parseFloat(document.getElementById('emiAmountInput').value) || 0;
+            const annualRate = parseFloat(document.getElementById('emiRateInput').value) || 0;
+            const years = parseFloat(document.getElementById('emiYearsInput').value) || 1;
+
+            const r = annualRate / 12 / 100;
+            const n = years * 12;
+
+            let emi = 0;
+            if (r === 0) {
+                emi = P / n;
+            } else {
+                const factor = Math.pow(1 + r, n);
+                emi = P * r * factor / (factor - 1);
+            }
+            const totalPayment = emi * n;
+            const totalInterest = totalPayment - P;
+
+            document.getElementById('emiMonthlyOut').textContent = formatMoney(emi);
+            document.getElementById('emiInterestOut').textContent = formatMoney(totalInterest);
+            document.getElementById('emiTotalOut').textContent = formatMoney(totalPayment);
+
+            updateEmiChart(P, totalInterest);
+        }
+
+        function updateEmiChart(principal, interest) {
+            const ctx = document.getElementById('emiChart').getContext('2d');
+            if (emiChartInstance) {
+                emiChartInstance.data.datasets[0].data = [principal, interest];
+                emiChartInstance.update();
+            } else {
+                emiChartInstance = new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['আসল লোন', 'মোট সুদ'],
+                        datasets: [{
+                            data: [principal, interest],
+                            backgroundColor: ['#0f172a', '#f43f5e'],
+                            borderWidth: 0,
+                            hoverOffset: 6
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        cutout: '70%',
+                        plugins: { legend: { display: false } }
+                    }
+                });
+            }
+        }
+
+        // --- 4. CAGR & ROI Calculator Logic ---
+        function calculateCAGR() {
+            const initial = parseFloat(document.getElementById('cagrInitialInput').value) || 1;
+            const finalVal = parseFloat(document.getElementById('cagrFinalInput').value) || 0;
+            const years = parseFloat(document.getElementById('cagrYearsInput').value) || 1;
+
+            const cagr = (Math.pow(finalVal / initial, 1 / years) - 1) * 100;
+            const roi = ((finalVal - initial) / initial) * 100;
+            const profit = finalVal - initial;
+
+            document.getElementById('cagrOut').textContent = `${isFinite(cagr) ? cagr.toFixed(2) : '0.00'}%`;
+            document.getElementById('roiOut').textContent = `${isFinite(roi) ? roi.toFixed(2) : '0.00'}%`;
+            
+            const profitEl = document.getElementById('profitOut');
+            if (profit >= 0) {
+                profitEl.textContent = `+${formatMoney(profit)}`;
+                profitEl.className = 'font-num font-bold text-lg text-brand-emerald mt-1';
+            } else {
+                profitEl.textContent = `-${formatMoney(Math.abs(profit))}`;
+                profitEl.className = 'font-num font-bold text-lg text-rose-600 mt-1';
+            }
+        }
+
+        function calculateAll() {
+            calculateSIP();
+            calculateCI();
+            calculateEMI();
+            calculateCAGR();
+        }
+
+        // --- FAQ Accordion ---
+        document.querySelectorAll('.faq-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('svg');
+                const isOpen = !content.classList.contains('hidden');
+                
+                document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                document.querySelectorAll('.faq-btn svg').forEach(i => i.classList.remove('rotate-180'));
+
+                if (!isOpen) {
+                    content.classList.remove('hidden');
+                    icon.classList.add('rotate-180');
+                }
+            });
+        });
+
+        // --- Mobile Menu Toggle ---
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+        document.getElementById('mobileMenuBtn').addEventListener('click', toggleMobileMenu);
+
+        // --- Modal Content (AdSense Policy Pages) ---
+        const policyContent = {
+            about: {
+                title: 'আমাদের সম্পর্কে (About Us)',
+                html: `
+                    <p><strong>GrowCalcHub.com</strong> হলো একটি আধুনিক ও নির্ভরযোগ্য অনলাইন ফিন্যান্সিয়াল ক্যালকুলেটর প্ল্যাটফর্ম। আমাদের মূল লক্ষ্য হলো সাধারণ মানুষ, শিক্ষার্থী, বিনিয়োগকারী এবং ব্যবসায়ীদের জন্য জটিল আর্থিক হিসাবগুলোকে সহজ, দ্রুত এবং নির্ভুলভাবে উপস্থাপন করা।</p>
+                    <p>আমাদের সকল টুলস সম্পূর্ণ ফ্রি এবং এগুলো সরাসরি আপনার ব্রাউজারে কাজ করে। ফলে কোনো রেজিস্ট্রেশন বা ব্যক্তিগত তথ্য শেয়ার করা ছাড়াই আপনি SIP, চক্রবৃদ্ধি সুদ, লোন EMI এবং CAGR হিসাব করতে পারবেন।</p>
+                `
+            },
+            privacy: {
+                title: 'গোপনীয়তা নীতি (Privacy Policy)',
+                html: `
+                    <p>GrowCalcHub.com-এ আপনার গোপনীয়তা আমাদের কাছে সর্বোচ্চ অগ্রাধিকার পায়।</p>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><strong>তথ্য সংগ্রহ:</strong> আমাদের ক্যালকুলেটরগুলোতে আপনি যে সংখ্যাগুলো প্রবেশ করান, তা আমাদের কোনো সার্ভারে সংরক্ষণ বা পাঠানো হয় না।</li>
+                        <li><strong>কুকিজ ও বিজ্ঞাপন:</strong> সাইটটি ফ্রি রাখার জন্য আমরা ভবিষ্যতে Google AdSense-এর মতো তৃতীয় পক্ষের বিজ্ঞাপন সেবা ব্যবহার করতে পারি, যারা প্রাসঙ্গিক বিজ্ঞাপন দেখানোর জন্য কুকিজ ব্যবহার করতে পারে।</li>
+                        <li><strong>নিরাপত্তা:</strong> আমরা ব্যবহারকারীদের কোনো সংবেদনশীল আর্থিক বা ব্যাংকিং তথ্য কখনোই চাই না।</li>
+                    </ul>
+                `
+            },
+            terms: {
+                title: 'শর্তাবলী (Terms of Service)',
+                html: `
+                    <p>GrowCalcHub.com ব্যবহার করার মাধ্যমে আপনি নিচের শর্তাবলীতে সম্মত হচ্ছেন:</p>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>এই ওয়েবসাইটের সকল ক্যালকুলেটর কেবল শিক্ষামূলক এবং ধারণাগত পরিকল্পনার উদ্দেশ্যে তৈরি।</li>
+                        <li>বিনিয়োগ বা ঋণ সংক্রান্ত যেকোনো চূড়ান্ত সিদ্ধান্ত নেওয়ার আগে অনুগ্রহ করে একজন নিবন্ধিত আর্থিক উপদেষ্টা (Financial Advisor) বা আপনার ব্যাংকের সাথে পরামর্শ করুন।</li>
+                        <li>আমাদের কন্টেন্ট বা টুলসের অনুমতিবিহীন কপি বা বাণিজ্যিক পুনর্বিতরণ নিষিদ্ধ।</li>
+                    </ul>
+                `
+            },
+            disclaimer: {
+                title: 'দাবিত্যাগ (Disclaimer)',
+                html: `
+                    <p>যদিও আমরা গাণিতিকভাবে ১০০% নির্ভুল ফলাফল প্রদানের জন্য সর্বোচ্চ চেষ্টা করি, তথাপি বাজারের অস্থিরতা, ব্যাংকের সুদের হারের পরিবর্তন এবং কর (Tax)-এর কারণে প্রকৃত ফলাফল কিছুটা ভিন্ন হতে পারে। GrowCalcHub.com কোনো আর্থিক ক্ষতির জন্য দায়ী থাকবে না।</p>
+                `
+            },
+            contact: {
+                title: 'যোগাযোগ করুন (Contact Us)',
+                html: `
+                    <p>যেকোনো পরামর্শ, প্রশ্ন বা কারিগরি সহায়তার জন্য আমাদের সাথে যোগাযোগ করুন।</p>
+                    <form id="contactForm" class="space-y-4 mt-4">
+                        <div>
+                            <label class="block text-xs font-bold text-brand-navy mb-1">আপনার নাম</label>
+                            <input type="text" required placeholder="নাম লিখুন" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-emerald focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-brand-navy mb-1">ইমেইল ঠিকানা</label>
+                            <input type="email" required placeholder="example@mail.com" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-emerald focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-brand-navy mb-1">আপনার বার্তা</label>
+                            <textarea required rows="3" placeholder="বিস্তারিত লিখুন..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-emerald focus:outline-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-emerald text-white font-bold hover:bg-brand-emeraldDark transition-colors">বার্তা পাঠান</button>
+                    </form>
+                `
+            }
+        };
+
+        function openModal(type) {
+            const data = policyContent[type];
+            if (!data) return;
+            document.getElementById('modalTitle').textContent = data.title;
+            document.getElementById('modalBody').innerHTML = data.html;
+            document.getElementById('modalOverlay').classList.remove('hidden');
+
+            if (type === 'contact') {
+                const form = document.getElementById('contactForm');
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    closeModal();
+                    showToast('আপনার বার্তাটি সফলভাবে পাঠানো হয়েছে! ধন্যবাদ।');
+                });
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('modalOverlay').classList.add('hidden');
+        }
+
+        document.getElementById('modalOverlay').addEventListener('click', (e) => {
+            if (e.target.id === 'modalOverlay') closeModal();
+        });
+
+        // --- Toast Notification ---
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMsg').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        // --- Initialize on Window Load ---
+        window.onload = function() {
+            bindSync('sipAmountInput', 'sipAmountRange', calculateSIP);
+            bindSync('sipRateInput', 'sipRateRange', calculateSIP);
+            bindSync('sipYearsInput', 'sipYearsRange', calculateSIP);
+
+            bindSync('ciPrincipalInput', 'ciPrincipalRange', calculateCI);
+            bindSync('ciRateInput', 'ciRateRange', calculateCI);
+            document.getElementById('ciYearsRange').addEventListener('input', calculateCI);
+            document.getElementById('ciFreqSelect').addEventListener('change', calculateCI);
+
+            bindSync('emiAmountInput', 'emiAmountRange', calculateEMI);
+            bindSync('emiRateInput', 'emiRateRange', calculateEMI);
+            bindSync('emiYearsInput', 'emiYearsRange', calculateEMI);
+
+            document.getElementById('cagrInitialInput').addEventListener('input', calculateCAGR);
+            document.getElementById('cagrFinalInput').addEventListener('input', calculateCAGR);
+            bindSync('cagrYearsInput', 'cagrYearsRange', calculateCAGR);
+
+            calculateAll();
+        };
+    </script>
+</body>
+</html>
